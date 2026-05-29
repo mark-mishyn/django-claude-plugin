@@ -7,13 +7,7 @@ Eliminates repetitive scaffolding when building Django JSON REST APIs — CRUD v
 ## Install
 
 ```bash
-claude plugins add /path/to/django-pet-plugin
-```
-
-Or from the repository:
-
-```bash
-claude plugins add https://github.com/<owner>/django-pet-plugin
+claude plugins add https://github.com/mark-mishyn/django-claude-plugin
 ```
 
 ## Commands
